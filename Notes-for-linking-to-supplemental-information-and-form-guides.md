@@ -8,3 +8,5 @@
   * http://themonstersknow.com/
     * search: http://themonstersknow.com/?s=aboleth
     * content pages: http://themonstersknow.com/aboleth-tactics/
+* generate settlement with populace and societal structure:
+  * https://wizardawn.and-mag.com/tool_ftown.php
